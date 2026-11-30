@@ -59,19 +59,18 @@
 ### 🔥 最近のアクティビティ
 <!-- ここは GitHub Actions が自動更新します -->
 <!-- ACTIVITY:START -->
+- 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
 - ✨ 新しい branch を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に作成
 - 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
-- 🟢 **1 commit** を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に push
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `curl -w '%{time_total}
-' -o /dev/null -s URL` でリクエスト時間だけ測れる。
+> 💡 **今日のTips** — `code --diff a b` で VS Code を差分ビューアとして単発起動できる。
 <!-- TIP:END -->
 
 ---
@@ -80,14 +79,14 @@
 <!-- 各リポの言語バイト数を合算した実測値。Actions が自動更新します -->
 <!-- LANGS:START -->
 ```text
-Go          ████████░░░░░░░░░░░░░░   37.7%
-TypeScript  ████████░░░░░░░░░░░░░░   37.1%
-HTML        ███░░░░░░░░░░░░░░░░░░░   11.5%
-CSS         █░░░░░░░░░░░░░░░░░░░░░    4.5%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░    3.8%
-Python      ░░░░░░░░░░░░░░░░░░░░░░    2.1%
+Go          ████████░░░░░░░░░░░░░░   35.5%
+TypeScript  ████████░░░░░░░░░░░░░░   34.9%
+HTML        ██░░░░░░░░░░░░░░░░░░░░   11.2%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░    5.5%
+CSS         █░░░░░░░░░░░░░░░░░░░░░    4.7%
+Rust        █░░░░░░░░░░░░░░░░░░░░░    3.4%
+Python      ░░░░░░░░░░░░░░░░░░░░░░    2.0%
 MoonBit     ░░░░░░░░░░░░░░░░░░░░░░    0.7%
-Ruby        ░░░░░░░░░░░░░░░░░░░░░░    0.7%
 ```
 <!-- LANGS:END -->
 
@@ -97,7 +96,7 @@ Ruby        ░░░░░░░░░░░░░░░░░░░░░░  
 <!-- 自前計算(GitHub API集計)。外部SVGの503に影響されない -->
 <!-- STATS:START -->
 ```text
-📦 Public repos      55
+📦 Public repos      56
 ⭐ Total stars        0
 🍴 Total forks        0
 👥 Followers          8
@@ -114,6 +113,6 @@ Ruby        ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-11-30 14:21 JST** — 💻 集中タイム
+🕒 最終更新: **2026-12-01 02:53 JST** — 🌙 深夜の実装(ほどほどに)
 <!-- CLOCK:END -->
 </p>
