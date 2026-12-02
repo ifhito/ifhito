@@ -59,18 +59,18 @@
 ### 🔥 最近のアクティビティ
 <!-- ここは GitHub Actions が自動更新します -->
 <!-- ACTIVITY:START -->
+- 🟢 **1 commit** を [`ifhito/ifhito.github.io`](https://github.com/ifhito/ifhito.github.io) に push
 - 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
 - ✨ 新しい branch を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に作成
 - 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
-- 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `code --diff a b` で VS Code を差分ビューアとして単発起動できる。
+> 💡 **今日のTips** — `git log --oneline --graph --all` でブランチの分岐を俯瞰できる。
 <!-- TIP:END -->
 
 ---
@@ -79,12 +79,12 @@
 <!-- 各リポの言語バイト数を合算した実測値。Actions が自動更新します -->
 <!-- LANGS:START -->
 ```text
-Go          ████████░░░░░░░░░░░░░░   35.5%
-TypeScript  ████████░░░░░░░░░░░░░░   34.9%
-HTML        ██░░░░░░░░░░░░░░░░░░░░   11.2%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░    5.5%
+Go          ████████░░░░░░░░░░░░░░   35.2%
+TypeScript  ████████░░░░░░░░░░░░░░   34.6%
+HTML        ██░░░░░░░░░░░░░░░░░░░░   11.1%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░    5.6%
 CSS         █░░░░░░░░░░░░░░░░░░░░░    4.7%
-Rust        █░░░░░░░░░░░░░░░░░░░░░    3.4%
+Rust        █░░░░░░░░░░░░░░░░░░░░░    4.0%
 Python      ░░░░░░░░░░░░░░░░░░░░░░    2.0%
 MoonBit     ░░░░░░░░░░░░░░░░░░░░░░    0.7%
 ```
@@ -113,6 +113,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-01 17:12 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-02 18:49 JST** — 🌆 夕方のハック
 <!-- CLOCK:END -->
 </p>
