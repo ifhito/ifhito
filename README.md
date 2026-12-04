@@ -62,15 +62,15 @@
 - 🟢 **1 commit** を [`ifhito/ifhito.github.io`](https://github.com/ifhito/ifhito.github.io) に push
 - 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
-- ✨ 新しい branch を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に作成
 - 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
+- 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `gh pr create --fill` でコミットからPR本文を自動生成。
+> 💡 **今日のTips** — `tldr <cmd>` は man より実例が早い。`tldr tar` で圧縮コマンドが即わかる。
 <!-- TIP:END -->
 
 ---
@@ -113,6 +113,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-04 18:24 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-05 05:07 JST** — ☀️ おはようコーディング
 <!-- CLOCK:END -->
 </p>
