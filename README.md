@@ -59,18 +59,18 @@
 ### 🔥 最近のアクティビティ
 <!-- ここは GitHub Actions が自動更新します -->
 <!-- ACTIVITY:START -->
-- 🟢 **1 commit** を [`ifhito/ifhito.github.io`](https://github.com/ifhito/ifhito.github.io) に push
 - 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
 - 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
+- 🔀 PR #253 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `jq -c .` で JSON を1行化、`jq .` で整形。ログ整形の定番。
+> 💡 **今日のTips** — `python -m http.server` で今いるディレクトリを即席Webサーバに。
 <!-- TIP:END -->
 
 ---
@@ -113,6 +113,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-10 21:13 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-11 17:46 JST** — 🌆 夕方のハック
 <!-- CLOCK:END -->
 </p>
