@@ -70,7 +70,8 @@
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `python -m http.server` で今いるディレクトリを即席Webサーバに。
+> 💡 **今日のTips** — `curl -w '%{time_total}
+' -o /dev/null -s URL` でリクエスト時間だけ測れる。
 <!-- TIP:END -->
 
 ---
@@ -113,6 +114,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-11 17:46 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-12 13:51 JST** — 💻 集中タイム
 <!-- CLOCK:END -->
 </p>
