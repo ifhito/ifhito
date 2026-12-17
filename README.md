@@ -59,18 +59,18 @@
 ### 🔥 最近のアクティビティ
 <!-- ここは GitHub Actions が自動更新します -->
 <!-- ACTIVITY:START -->
+- 🟢 **1 commit** を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に push
 - 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
 - 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
-- 🔀 PR #253 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `tldr <cmd>` は man より実例が早い。`tldr tar` で圧縮コマンドが即わかる。
+> 💡 **今日のTips** — `git commit --amend --no-edit` で直前のコミットに変更をそっと追記できる。
 <!-- TIP:END -->
 
 ---
@@ -113,6 +113,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-17 21:07 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-18 06:38 JST** — ☀️ おはようコーディング
 <!-- CLOCK:END -->
 </p>
