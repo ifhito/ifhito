@@ -62,15 +62,14 @@
 - 🟢 **1 commit** を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に push
 - 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 - ⭐ [`vladikk/modularity`](https://github.com/vladikk/modularity) に Star
-- 🔀 PR #254 を **merged** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
-- 🔀 PR #254 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `python -m http.server` で今いるディレクトリを即席Webサーバに。
+> 💡 **今日のTips** — `curl -w '%{time_total}
+' -o /dev/null -s URL` でリクエスト時間だけ測れる。
 <!-- TIP:END -->
 
 ---
@@ -113,6 +112,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-23 21:54 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-24 07:26 JST** — ☀️ おはようコーディング
 <!-- CLOCK:END -->
 </p>
