@@ -60,14 +60,13 @@
 <!-- ここは GitHub Actions が自動更新します -->
 <!-- ACTIVITY:START -->
 - 🟢 **1 commit** を [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation) に push
-- 🔀 PR #255 を **opened** — [`ifhito/hamburger_evaluation`](https://github.com/ifhito/hamburger_evaluation)
 <!-- ACTIVITY:END -->
 
 ---
 
 ### 💡 今日のひとこと
 <!-- TIP:START -->
-> 💡 **今日のTips** — `git commit --amend --no-edit` で直前のコミットに変更をそっと追記できる。
+> 💡 **今日のTips** — `git switch -c feat/x` は `checkout -b` の現代的な別名。意図が読みやすい。
 <!-- TIP:END -->
 
 ---
@@ -110,6 +109,6 @@ MoonBit     ░░░░░░░░░░░░░░░░░░░░░░  
 
 <p align="center">
   <!-- CLOCK:START -->
-🕒 最終更新: **2026-12-30 22:26 JST** — 🌆 夕方のハック
+🕒 最終更新: **2026-12-31 08:07 JST** — ☀️ おはようコーディング
 <!-- CLOCK:END -->
 </p>
